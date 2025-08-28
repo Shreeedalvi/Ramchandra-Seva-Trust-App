@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login — Ramchandra Seva Trust</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+
+  <div class="nav">
+    <div class="brand">
+      <div class="logo">
+        <img src="images/logo.png" alt="logo">
+      </div> 
+      <div>
+        <div style="font-weight:800">Shri Ramchandra Seva Trust</div>
+        <div class="badge">www.ramchandrasevatrust.com</div>
+      </div>
+    </div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Campaigns</a>
+      <a href="donate.html">Donate</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div id="authButtons">
+      <a href="login.html" class="btn secondary">Log in</a>
+      <a href="signup.html" class="btn">Sign up</a>
+    </div>
+    <div id="userMenu" class="hidden">
+      <a href="dashboard.html">Dashboard</a>
+      <button class="btn secondary" onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+<section class="container card" style="max-width:520px">
+  <h1>Log in</h1>
+  <input id="email" class="input" placeholder="Email">
+  <input id="password" class="input" type="password" placeholder="Password" style="margin-top:8px">
+  <button class="btn block" style="margin-top:12px" onclick="login()">Log in</button>
+  <p class="muted">No account? <a href="signup.html">Sign up</a></p>
+</section>
+
+ <footer class="footer">
+    © 2007 Ramchandra Seva Trust | All Rights Reserved
+  </footer>
+</body>
+</html>

@@ -1,0 +1,201 @@
+
+:root {
+          /*  Brand Colors  */
+  --brand: #0ea5e9;       /* Primary brand color */
+  --brand-2: #0284c7;     /* Secondary brand color */
+
+     /* Backgrounds & Surfaces  */
+  --bg: #f9fafb;          /* Page background */
+  --card: #ffffff;        /* Card / navbar background */
+
+         /* Text Colors */
+  --text: #111827;           /* Primary text */
+  --muted: #6b7280;           /* Muted/secondary text */
+
+      /* Borders & Accents */
+  --accent: #e5e7eb;          /* Light gray border */
+
+         /* Status Colors */
+  --success: #22c55e;     /* Green (success state) */
+  --error: #ef4444;       /* Red (error state) */
+  --warning: #facc15;     /* Yellow (warning) */
+}
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu,
+    'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+}
+
+
+a {
+  color: var(--brand);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+                                     /* Container */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+                                       /* Navbar */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background: var(--card);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.nav a {
+  margin: 0 10px;
+  color: var(--text);
+}
+
+                              /* Brand / Logo */
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+                                      /* Buttons */
+.btn {
+  background: var(--brand);
+  color: #ffffff;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn.secondary {
+  background: #ffffff;
+  color: var(--brand);
+  border: 2px solid var(--brand);
+}
+
+.btn.block {
+  display: block;
+  width: 100%;
+}
+
+                                    /* Hero Section */
+.hero {
+  padding: 64px 24px;
+  background: linear-gradient(180deg, #ffffff, #f0fdfa);
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin: 0 0 12px;
+}
+
+
+                                 /* Grid Layouts */
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+.grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));  
+}
+
+
+                                    /* Card */
+.card {
+  background: var(--card);
+  border: 1px solid var(--accent);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.03);
+}
+
+                                /* Forms & Inputs */
+.input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid var(--accent);
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--brand);
+}
+
+                                      /* Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid var(--accent);
+  padding: 10px;
+  text-align: left;
+}
+
+                       /* KPI (Stats) */
+.kpi {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.kpi strong {
+  font-size: 22px;
+}
+
+                           /* Footer */
+.footer {
+  position: fixed;      
+  left: 0;
+  bottom: 0;
+  width: 100%;          
+  background: var(--card);
+  color: var(--muted);
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.05);
+}
+
+                             /* Badges */
+.badge {
+  background: #ecfeff;
+  border: 1px solid #cffafe;
+  color: #0e7490;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Utilities */
+.hidden {
+  display: none;
+}
+
+                        /* Gallery */
+#gallery img{
+width:32rem;
+margin-left: 5px;
+}
+
+                

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ramchandra Seva Trust — Home</title>                     
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+                                       <!--Navbar-->
+  <div class="nav">
+    <div class="brand">
+                                    <!--Logo-->
+      <div class="logo">
+        <img src="images/logo.png" alt="logo">
+      </div>                                
+      <div>
+        <div style="font-weight:800">Shri Ramchandra Seva Trust</div>
+        <div class="badge">www.ramchandrasevatrust.com</div>
+      </div>
+    </div>
+    <div>
+                                 <!--HomePage-->
+      <a href="about.html">About</a>                                 <!--About Us-->
+      <a href="gallery.html">Gallery</a>                                        <!--All photos and Videos-->
+      <a href="contact.html">Contact</a>                                             <!--Contacts of founder and trustees-->
+    </div>
+    <div id="authButtons">
+      <a href="login.html" class="btn secondary">Log in</a>           <!--Login & Sign up buttons-->
+      <a href="signup.html" class="btn">Sign up</a>
+    </div>
+    <div id="userMenu" class="hidden">
+      <a href="dashboard.html">Dashboard</a>
+      <button class="btn secondary" onclick="logout()">Logout</button>            <!--Logout button-->
+    </div>
+  </div>
+
+<section class="hero container">                                                   <!--Main-->
+  <h1>Serving with Compassion. Building with Trust.</h1>
+  <p class="muted">We are a non-profit dedicated to  Education, Goshala(Cowshed) and relief efforts for communities in need.</p>
+  <div style="display:flex;gap:12px;margin-top:12px">
+    <a class="btn" href="donate.html">Donate Now</a>
+    <a class="btn secondary" href="projects.html">See Campaigns</a>
+  </div>
+</section>
+                                                     <!--Active total money raised,donors,Campaigns-->
+<section class="container">
+  <div class="grid grid-3">
+    <div class="card kpi"><div class="logo" style="width:36px;height:36px">₹</div><div><div>Raised</div><strong id="kpiRaised">—</strong></div></div>
+    <div class="card kpi"><div class="logo" style="width:36px;height:36px">👥</div><div><div>Donors</div><strong id="kpiDonors">—</strong></div></div>
+    <div class="card kpi"><div class="logo" style="width:36px;height:36px">🎯</div><div><div>Active Campaigns</div><strong id="kpiCampaigns">—</strong></div></div>
+  </div>
+</section>
+                                              <!--Current Campaigns videos/photos-->
+<section class="container">                                              
+  <h1>Ongoing Campaigns</h1>     
+  <h4>🏫 Building Hope for Children
+We are working on constructing new classrooms and facilities for underprivileged kids, providing them with a safe and supportive place to learn and grow. This project will help create an environment where every child can dream bigger, study with dignity, and shape a brighter future.
+
+Your support will bring smiles to many little faces and lay the foundation for generations to come.</h4>                                 
+  <div class="ongoing-campaign">
+    <video controls muted width="100%" height="600px">
+    <source src="images/video1.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+<br>
+<br>
+                                                                       <!--Footer-->
+
+ <footer class="footer">
+    © 2007 Ramchandra Seva Trust | All Rights Reserved
+  </footer>
+</body>
+</html>
